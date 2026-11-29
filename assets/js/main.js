@@ -93,9 +93,10 @@ const scrollActive = () => {
     const sectionHeight = current.offsetHeight,
       sectionTop = current.offsetTop - 58,
       sectionId = current.getAttribute("id");
-    sectionsClass = document.querySelector(
+    const sectionsClass = document.querySelector(
       ".nav__menu a[href*=" + sectionId + "]"
     );
+    if (!sectionsClass) return; // sections without a nav link (e.g. home)
 
     if (scrollDown > sectionTop && scrollDown <= sectionTop + sectionHeight) {
       sectionsClass.classList.add("active-link");
@@ -157,4 +158,4 @@ sr.reveal(
   .contact__social, .contact__data`,
   { origin: "left" }
 );
-sr.reveal(`.services__card, .projects__card`, { interval: 100 });
+sr.reveal(`.services__card, .projects__card, .certs__item`, { interval: 100 });

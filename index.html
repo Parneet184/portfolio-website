@@ -4,6 +4,8 @@
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description"
+        content="Parneet Kaur — B.Tech CSE (AI/ML) student building full-stack web and mobile apps, optimization systems and RAG pipelines." />
 
     <!-- REMIXICON -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/3.4.0/remixicon.css" crossorigin="" />
@@ -15,41 +17,41 @@
 
     <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
 
-    <title>My Portfolio Web</title>
+    <title>Parneet Kaur | Software &amp; AI/ML Engineer</title>
 </head>
 
 <body>
     <!-- HEADER -->
     <header class="header" id="header">
         <nav class="nav container">
-            <a href="#" class="nav__logo">
+            <a href="#home" class="nav__logo">
                 <span class="nav__logo-circle">P</span>
-                <span class="nav__logo-name">Parneet Sandhu</span>
+                <span class="nav__logo-name">Parneet Kaur</span>
             </a>
 
             <div class="nav__menu" id="nav-menu">
                 <span class="nav__title">Menu</span>
-                <h3 class="nav__name">Parneet</h3>
+                <h3 class="nav__name">Parneet Kaur</h3>
 
                 <ul class="nav__list">
-                    <!-- <li class="nav__item">
-                        <a href="#home" class="nav__link">Home</a>
-                    </li> -->
-
                     <li class="nav__item">
-                        <a href="#about" class="nav__link">About Me</a>
+                        <a href="#about" class="nav__link">About</a>
                     </li>
 
                     <li class="nav__item">
-                        <a href="#skills" class="nav__link">My Skills</a>
-                    </li>
-
-                    <li class="nav__item">
-                        <a href="#services" class="nav__link">Let's Connect</a>
+                        <a href="#skills" class="nav__link">Skills</a>
                     </li>
 
                     <li class="nav__item">
                         <a href="#projects" class="nav__link">Projects</a>
+                    </li>
+
+                    <li class="nav__item">
+                        <a href="#achievements" class="nav__link">Achievements</a>
+                    </li>
+
+                    <li class="nav__item">
+                        <a href="#connect" class="nav__link">Connect</a>
                     </li>
 
                     <li class="nav__item">
@@ -65,10 +67,10 @@
 
             <div class="nav__buttons">
                 <!-- Theme Button -->
-                <i class="ri-moon-line change-theme" id="theme-button"></i>
+                <i class="ri-moon-line change-theme" id="theme-button" aria-label="Toggle dark mode"></i>
 
                 <!-- Toggle button -->
-                <div class="nav__toggle" id="nav-toggle">
+                <div class="nav__toggle" id="nav-toggle" aria-label="Open menu">
                     <i class="ri-menu-4-line"></i>
                 </div>
             </div>
@@ -80,10 +82,10 @@
         <!-- HOME -->
         <section class="home section" id="home">
             <div class="home__container container grid">
-                <h1 class="home__name">Parneet K</h1>
+                <h1 class="home__name">Parneet Kaur</h1>
                 <div class="home__perfil">
                     <div class="home__image">
-                        <img src="assets/img/port_pari_image3.jpeg" alt="image" class="home__img" />
+                        <img src="assets/img/port_pari_image3.jpeg" alt="Portrait of Parneet Kaur" class="home__img" />
                         <div class="home__shadow"></div>
 
                         <img src="assets/img/curved-arrow.svg" alt="" class="home__arrow" />
@@ -93,23 +95,24 @@
                     </div>
 
                     <div class="home__social">
-                        <a href="#about" target="_blank" class="home__social-link"><i class="ri-instagram-line"></i></a>
                         <a href="https://www.linkedin.com/in/parneet-kaur-257312296/" target="_blank"
-                            class="home__social-link"><i class="ri-linkedin-box-line"></i>
+                            class="home__social-link" aria-label="LinkedIn"><i class="ri-linkedin-box-line"></i>
                         </a>
-                        <a href="https://github.com/Parneet184" target="_blank" class="home__social-link"><i
-                                class="ri-github-line"></i></a>
+                        <a href="https://github.com/Parneet184" target="_blank" class="home__social-link"
+                            aria-label="GitHub"><i class="ri-github-line"></i></a>
+                        <a href="mailto:parneet100804@gmail.com" class="home__social-link" aria-label="Email"><i
+                                class="ri-mail-line"></i></a>
                     </div>
                 </div>
 
                 <div class="home__info">
                     <p class="home__description">
-                        <b>Skilled in Java,</b> DSA, Full Stack Development, and Machine Learning, building efficient
-                        systems that solve real-world problems.
+                        <b>Software &amp; AI/ML Engineer</b> in the making: I build full-stack web and mobile
+                        apps, optimization systems, and RAG pipelines that solve real-world problems.
                     </p>
 
-                    <a href="assets/img/Akal_University.pdf" target="_blank" class="button home__button">
-                        View CV
+                    <a href="assets/Parneet_Kaur_CV.pdf" target="_blank" class="button home__button">
+                        <i class="ri-file-text-line"></i> View CV
                     </a>
 
                     <a href="#about" class="home__scroll">
@@ -128,7 +131,7 @@
                 <h2 class="section__title-1"><span>About Me.</span></h2>
                 <div class="about__perfil">
                     <div class="about__image">
-                        <img src="assets/img/port_pari_image2.jpeg" alt="image" class="about__img" />
+                        <img src="assets/img/port_pari_image2.jpeg" alt="Parneet Kaur" class="about__img" />
                         <div class="about__shadow"></div>
                         <div class="geometric-box"></div>
                         <img src="assets/img/random-lines.svg" alt="" class="about__line" />
@@ -136,35 +139,45 @@
                     </div>
                 </div>
                 <div class="about__info">
-                    <!-- <p class="about__description">
-                        Passionate about creating <b>Web Pages</b> with
-                        <b>UI/UX user interface</b>, I have years of experience and many
-                        clients are happy with the projects carried out.
-                    </p> -->
-
                     <ul class="about__list">
                         <li class="about__item">
-                            BTech Computer Science Student
+                            Final-year B.Tech CSE (AI/ML) at Akal University, CGPA 9.71
                         </li>
                         <li class="about__item">
-                            President, Turing Truncheons - Akal Tech Society
+                            President, Turing Truncheons – Akal Tech Society (7 clubs)
                         </li>
                         <li class="about__item">
-                            Build full-stack websites integrated with Machine Learning models
+                            Led 53+ hackathons, workshops &amp; competitions with 3,400+ participant engagements
                         </li>
                         <li class="about__item">
-                            Developed an application for university use, addressing real institutional needs
+                            Build full-stack web and mobile apps, optimization systems, and RAG pipelines
                         </li>
                         <li class="about__item">
-                            Continuously improving logical thinking through consistent DSA with Java practice
+                            Seeking Software Engineering and AI/ML roles
                         </li>
                     </ul>
+
+                    <div class="about__stats">
+                        <div class="about__stat">
+                            <span class="about__stat-number">9.71</span>
+                            <span class="about__stat-label">CGPA</span>
+                        </div>
+                        <div class="about__stat">
+                            <span class="about__stat-number">53+</span>
+                            <span class="about__stat-label">Events led</span>
+                        </div>
+                        <div class="about__stat">
+                            <span class="about__stat-number">250+</span>
+                            <span class="about__stat-label">Codeforces problems</span>
+                        </div>
+                    </div>
+
                     <div class="about__buttons">
                         <a href="#contact" class="button">
                             <i class="ri-send-plane-line"></i> Contact Me
                         </a>
                         <a href="https://www.linkedin.com/in/parneet-kaur-257312296/" target="_blank"
-                            class="button__ghost">
+                            class="button__ghost" aria-label="LinkedIn">
                             <i class="ri-linkedin-box-line"></i>
                         </a>
                     </div>
@@ -179,313 +192,77 @@
             <div class="skills__container container grid">
 
                 <div class="skills__content">
-                    <h3 class="skills__title">Programming</h3>
-
+                    <h3 class="skills__title">Languages</h3>
                     <div class="skills__icons">
-
-                        <div class="skill-box">
-                            <i class="devicon-java-plain colored"></i>
-                            <p>Java</p>
-                        </div>
-
-                        <div class="skill-box">
-                            <i class="devicon-python-plain colored"></i>
-                            <p>Python</p>
-                        </div>
-
-                        <div class="skill-box">
-                            <i class="devicon-cplusplus-plain colored"></i>
-                            <p>C++</p>
-                        </div>
-
-                        <div class="skill-box">
-                            <i class="devicon-c-plain colored"></i>
-                            <p>C</p>
-                        </div>
-
-                        <div class="skill-box">
-                            <i class="devicon-javascript-plain colored"></i>
-                            <p>JavaScript</p>
-                        </div>
-
-                    </div>
-                </div>
-
-
-                <div class="skills__content">
-                    <h3 class="skills__title">Core Concepts</h3>
-
-                    <div class="skills__icons">
-
-                        <div class="skill-box">
-                            <i class="bx bx-code-alt"></i>
-                            <p>Data Structures</p>
-                        </div>
-
-                        <div class="skill-box">
-                            <i class="bx bx-git-branch"></i>
-                            <p>Algorithms</p>
-                        </div>
-
-                        <div class="skill-box">
-                            <i class="bx bx-cube"></i>
-                            <p>OOP</p>
-                        </div>
-
-                        <div class="skill-box">
-                            <i class="devicon-mysql-plain colored"></i>
-                            <p>DBMS</p>
-                        </div>
-
-                        <div class="skill-box">
-                            <i class="bx bx-network-chart"></i>
-                            <p>Networking</p>
-                        </div>
-
-                        <div class="skill-box">
-                            <i class="bx bx-calculator"></i>
-                            <p>Algebra</p>
-                        </div>
-
-                        <div class="skill-box">
-                            <i class="bx bx-chip"></i>
-                            <p>Operating Systems</p>
-                        </div>
-
-                    </div>
-
-
-                </div>
-
-                <div class="skills__content">
-                    <h3 class="skills__title">Web Development</h3>
-
-                    <div class="skills__icons">
-
-                        <div class="skill-box">
-                            <i class="devicon-html5-plain colored"></i>
-                            <p>HTML</p>
-                        </div>
-
-                        <div class="skill-box">
-                            <i class="devicon-css3-plain colored"></i>
-                            <p>CSS</p>
-                        </div>
-
-                        <div class="skill-box">
-                            <i class="devicon-javascript-plain colored"></i>
-                            <p>JavaScript</p>
-                        </div>
-
-                        <div class="skill-box">
-                            <i class="devicon-react-original colored"></i>
-                            <p>React</p>
-                        </div>
-
-                        <div class="skill-box">
-                            <i class="devicon-nodejs-plain colored"></i>
-                            <p>Node.js</p>
-                        </div>
-
-                        <div class="skill-box">
-                            <i class="devicon-express-original"></i>
-                            <p>Express.js</p>
-                        </div>
-
-                        <div class="skill-box">
-                            <i class="devicon-bootstrap-plain colored"></i>
-                            <p>Bootstrap</p>
-                        </div>
-
+                        <div class="skill-box"><i class="devicon-java-plain colored"></i><p>Java</p></div>
+                        <div class="skill-box"><i class="devicon-python-plain colored"></i><p>Python</p></div>
+                        <div class="skill-box"><i class="devicon-javascript-plain colored"></i><p>JavaScript</p></div>
+                        <div class="skill-box"><i class="devicon-dart-plain colored"></i><p>Dart</p></div>
+                        <div class="skill-box"><i class="bx bx-data"></i><p>SQL</p></div>
                     </div>
                 </div>
 
                 <div class="skills__content">
-                    <h3 class="skills__title">Machine Learning</h3>
-
+                    <h3 class="skills__title">Core CS</h3>
                     <div class="skills__icons">
+                        <div class="skill-box"><i class="bx bx-code-alt"></i><p>DSA</p></div>
+                        <div class="skill-box"><i class="bx bx-cube"></i><p>OOP</p></div>
+                        <div class="skill-box"><i class="bx bx-table"></i><p>DBMS</p></div>
+                        <div class="skill-box"><i class="bx bx-chip"></i><p>Operating Systems</p></div>
+                        <div class="skill-box"><i class="bx bx-network-chart"></i><p>Computer Networks</p></div>
+                    </div>
+                </div>
 
-                        <div class="skill-box">
-                            <i class="devicon-python-plain colored"></i>
-                            <p>Python</p>
-                        </div>
+                <div class="skills__content">
+                    <h3 class="skills__title">Web &amp; Mobile</h3>
+                    <div class="skills__icons">
+                        <div class="skill-box"><i class="devicon-fastapi-plain colored"></i><p>FastAPI</p></div>
+                        <div class="skill-box"><i class="devicon-flask-original"></i><p>Flask</p></div>
+                        <div class="skill-box"><i class="devicon-nodejs-plain colored"></i><p>Node.js</p></div>
+                        <div class="skill-box"><i class="devicon-express-original"></i><p>Express.js</p></div>
+                        <div class="skill-box"><i class="bx bx-transfer-alt"></i><p>REST APIs</p></div>
+                        <div class="skill-box"><i class="devicon-flutter-plain colored"></i><p>Flutter</p></div>
+                        <div class="skill-box"><i class="devicon-react-original colored"></i><p>React Native</p></div>
+                        <div class="skill-box"><i class="devicon-html5-plain colored"></i><p>HTML</p></div>
+                        <div class="skill-box"><i class="devicon-css3-plain colored"></i><p>CSS</p></div>
+                    </div>
+                </div>
 
-                        <div class="skill-box">
-                            <i class="bx bx-calculator"></i>
-                            <p>NumPy</p>
-                        </div>
+                <div class="skills__content">
+                    <h3 class="skills__title">AI / ML</h3>
+                    <div class="skills__icons">
+                        <div class="skill-box"><i class="devicon-scikitlearn-plain colored"></i><p>Scikit-learn</p></div>
+                        <div class="skill-box"><i class="devicon-pandas-plain colored"></i><p>Pandas</p></div>
+                        <div class="skill-box"><i class="devicon-numpy-plain colored"></i><p>NumPy</p></div>
+                        <div class="skill-box"><i class="bx bx-search-alt"></i><p>RAG</p></div>
+                        <div class="skill-box"><i class="bx bx-bot"></i><p>LLM APIs</p></div>
+                        <div class="skill-box"><i class="bx bx-text"></i><p>Sentence-Transformers</p></div>
+                        <div class="skill-box"><i class="bx bx-layer"></i><p>ChromaDB</p></div>
+                        <div class="skill-box"><i class="bx bx-line-chart"></i><p>Linear Programming</p></div>
+                    </div>
+                </div>
 
-                        <div class="skill-box">
-                            <i class="bx bx-calculator"></i>
-                            <p>Pandas</p>
-                        </div>
-
-                        <div class="skill-box">
-                            <i class="devicon-scikitlearn-plain colored"></i>
-                            <p>Scikit-learn</p>
-                        </div>
-
-                        <div class="skill-box">
-                            <i class="devicon-tensorflow-original colored"></i>
-                            <p>TensorFlow</p>
-                        </div>
-
-                        <div class="skill-box">
-                            <i class="devicon-flask-original"></i>
-                            <p>Flask API</p>
-                        </div>
-
+                <div class="skills__content">
+                    <h3 class="skills__title">Databases</h3>
+                    <div class="skills__icons">
+                        <div class="skill-box"><i class="devicon-postgresql-plain colored"></i><p>PostgreSQL</p></div>
+                        <div class="skill-box"><i class="devicon-mongodb-plain colored"></i><p>MongoDB</p></div>
+                        <div class="skill-box"><i class="devicon-sqlite-plain colored"></i><p>SQLite</p></div>
+                        <div class="skill-box"><i class="devicon-supabase-plain colored"></i><p>Supabase</p></div>
                     </div>
                 </div>
 
                 <div class="skills__content">
                     <h3 class="skills__title">Tools</h3>
-
                     <div class="skills__icons">
-
-                        <div class="skill-box">
-                            <i class="devicon-git-plain colored"></i>
-                            <p>Git</p>
-                        </div>
-
-                        <div class="skill-box">
-                            <i class="devicon-github-original"></i>
-                            <p>GitHub</p>
-                        </div>
-
-                        <div class="skill-box">
-                            <i class="devicon-vscode-plain colored"></i>
-                            <p>VS Code</p>
-                        </div>
-
-                        <div class="skill-box">
-                            <i class="devicon-pycharm-plain colored"></i>
-                            <p>PyCharm</p>
-                        </div>
-
-                        <div class="skill-box">
-                            <i class="devicon-androidstudio-plain colored"></i>
-                            <p>Android Studio</p>
-                        </div>
-
-                        <div class="skill-box">
-                            <i class="devicon-jupyter-plain colored"></i>
-                            <p>Jupyter</p>
-                        </div>
-
-                        <div class="skill-box">
-                            <i class="devicon-ubuntu-plain colored"></i>
-                            <p>VirtualBox</p>
-                        </div>
-
+                        <div class="skill-box"><i class="devicon-git-plain colored"></i><p>Git</p></div>
+                        <div class="skill-box"><i class="devicon-github-original"></i><p>GitHub</p></div>
+                        <div class="skill-box"><i class="devicon-docker-plain colored"></i><p>Docker</p></div>
+                        <div class="skill-box"><i class="devicon-linux-plain"></i><p>Linux</p></div>
+                        <div class="skill-box"><i class="devicon-vscode-plain colored"></i><p>VS Code</p></div>
+                        <div class="skill-box"><i class="devicon-androidstudio-plain colored"></i><p>Android Studio</p></div>
                     </div>
                 </div>
-
-            </div>
-        </section>
-
-        <!-- SERVICES -->
-        <section class="services section" id="services">
-            <h2 class="section__title-2">
-                <span>Let's Connect.</span>
-            </h2>
-
-            <div class="services__container container grid">
-                <a href="https://www.linkedin.com/in/parneet-kaur-257312296/" target="_blank" class="services__link">
-                    <article class="services__card">
-                        <div class="services__border"></div>
-
-                        <div class="services__content">
-                            <div class="services__icon">
-                                <div class="services__box"></div>
-                                <i class="ri-linkedin-box-fill"></i>
-                            </div>
-
-                            <h2 class="services__title">LinkedIn</h2>
-
-                            <p class="services__description">
-                                Connect with me professionally and explore my experience, leadership, and projects.
-                            </p>
-                        </div>
-                    </article>
-                </a>
-
-                <a href="https://github.com/Parneet184" target="_blank" class="services__link">
-                    <article class="services__card">
-                        <div class="services__border"></div>
-
-                        <div class="services__content">
-                            <div class="services__icon">
-                                <div class="services__box"></div>
-                                <i class="ri-github-fill"></i>
-                            </div>
-
-                            <h2 class="services__title">GitHub</h2>
-
-                            <p class="services__description">
-                                Explore my projects, code repositories, and real-world implementations.
-                            </p>
-                        </div>
-                    </article>
-                </a>
-
-                <a href="#contact" class="services__link">
-                    <article class="services__card">
-                        <div class="services__border"></div>
-
-                        <div class="services__content">
-                            <div class="services__icon">
-                                <div class="services__box"></div>
-                                <i class="ri-mail-fill"></i>
-                            </div>
-
-                            <h2 class="services__title">Email</h2>
-
-                            <p class="services__description">
-                                Reach out to me at parneet100804@gmail.com
-                            </p>
-                        </div>
-                    </article>
-                </a>
-
-                <a href="https://www.hackerrank.com/profile/parneet100804" target="_blank" class="services__link">
-                    <article class="services__card">
-                        <div class="services__border"></div>
-
-                        <div class="services__content">
-                            <div class="services__icon">
-                                <div class="services__box"></div>
-                                <i class="ri-code-box-fill"></i>
-                            </div>
-
-                            <h2 class="services__title">HackerRank</h2>
-
-                            <p class="services__description">
-                                View my problem-solving practice, certifications, and coding achievements.
-                            </p>
-                        </div>
-                    </article>
-                </a>
-
-                <a href="https://codeforces.com/profile/Parneetkaur184" target="_blank" class="services__link">
-                    <article class="services__card">
-                        <div class="services__border"></div>
-
-                        <div class="services__content">
-                            <div class="services__icon">
-                                <div class="services__box"></div>
-                                <i class="ri-terminal-box-fill"></i>
-                            </div>
-
-                            <h2 class="services__title">Codeforces</h2>
-
-                            <p class="services__description">
-                                Explore my competitive programming contests and algorithmic problem-solving journey.
-                            </p>
-                        </div>
-                    </article>
-                </a>
-
 
             </div>
         </section>
@@ -497,96 +274,337 @@
             </h2>
 
             <div class="projects__container container grid">
+
+                <!-- SUPPLYSYNC -->
                 <article class="projects__card">
                     <div class="projects__image">
-                        <img src="assets/img/project-1.jpg" alt="image" class="projects__img" />
-                        <!-- <a href="#" class="projects__button button">
-                            <i class="ri-arrow-right-up-line"></i>
-                        </a> -->
+                        <!-- Replace with a screenshot of the network dashboard, or your poster -->
+                        <img src="assets/img/supplysync.svg"
+                            alt="SupplySync supply chain network with an optimized route highlighted"
+                            class="projects__img" />
+                        <span class="projects__badge"><i class="ri-award-line"></i> Best Poster · CISTM-2025</span>
                     </div>
                     <div class="projects__content">
-                        <h3 class="projects__subtitle">Website + ML</h3>
-                        <h2 class="projects__title">Wanderlust</h2>
+                        <h3 class="projects__subtitle">Optimization + ML · Nov 2025</h3>
+                        <h2 class="projects__title">SupplySync — AI-Powered Supply Chain Optimization</h2>
                         <p class="projects__description">
-                            Built a full-stack web application using the <b>MERN stack</b> with scalable backend. <br>
-                            Integrated a machine learning model for real-time <b>price prediction</b> using a Flask API.
+                            Four-tier optimizer (<b>46 nodes, 153 routes</b>) using Linear Programming with capacities
+                            and shortfall penalties. Random Forest delay predictions feed the LP cost, cutting
+                            delay-weighted shipments from <b>36% to 29%</b> for 7.5% more cost. Includes disruption
+                            simulation and an interactive network dashboard.
                         </p>
+                        <ul class="projects__tags">
+                            <li>Python</li><li>FastAPI</li><li>PuLP</li><li>Scikit-learn</li><li>Cytoscape.js</li><li>Docker</li>
+                        </ul>
                     </div>
                     <div class="projects__buttons">
-                        <a href="https://github.com/Parneet184/Wanderlust" target="_blank" class="projects__link">
-                            <i class="ri-github-line"></i> View
+                        <a href="https://github.com/Parneet184/SupplySync" target="_blank" class="projects__link">
+                            <i class="ri-github-line"></i> Code
+                        </a>
+                        <a href="https://supplysync-0lmd.onrender.com/" target="_blank" class="projects__link">
+                            <i class="ri-external-link-line"></i> Live demo
+                        </a>
+                    </div>
+                </article>
+
+                <!-- COGNICONTEXT -->
+                <article class="projects__card">
+                    <div class="projects__image">
+                        <img src="assets/img/cognicontext.svg"
+                            alt="CogniContext mobile app chat with retrieved Gurbani passages" class="projects__img" />
+                    </div>
+                    <div class="projects__content">
+                        <h3 class="projects__subtitle">RAG + Mobile App · 2026 – Present</h3>
+                        <h2 class="projects__title">CogniContext — Emotion-Aware Gurbani Guidance</h2>
+                        <p class="projects__description">
+                            RAG over all <b>38 Pauris of Japji Sahib</b> using multilingual-E5 embeddings and
+                            ChromaDB. An LLM infers the user's emotional theme to filter retrieval and generates
+                            grounded responses. <b>React Native</b> app with a Pauri reader, saved passages, journal,
+                            and context-aware follow-up chat.
+                        </p>
+                        <ul class="projects__tags">
+                            <li>FastAPI</li><li>ChromaDB</li><li>Sentence-Transformers</li><li>Groq LLM</li><li>React Native</li>
+                        </ul>
+                    </div>
+                    <div class="projects__buttons">
+                        <a href="https://github.com/Parneet184/CogniContext" target="_blank" class="projects__link">
+                            <i class="ri-github-line"></i> Code
+                        </a>
+                        <a href="https://youtube.com/shorts/Tpsv_14EdtM" target="_blank" class="projects__link">
+                            <i class="ri-play-circle-line"></i> Watch demo
+                        </a>
+                    </div>
+                </article>
+
+                <!-- H2MS -->
+                <article class="projects__card">
+                    <div class="projects__image">
+                        <!-- Replace with app screenshots in a phone frame -->
+                        <img src="assets/img/h2ms.svg"
+                            alt="Hostel Management System app showing a QR gatepass and role dashboards"
+                            class="projects__img" />
+                    </div>
+                    <div class="projects__content">
+                        <h3 class="projects__subtitle">Cross-platform App · May 2026</h3>
+                        <h2 class="projects__title">Hostel Management System (H2MS)</h2>
+                        <p class="projects__description">
+                            Cross-platform app with <b>four role-based dashboards</b> covering gatepasses, leave,
+                            attendance, complaints, mess and rooms. QR gatepass workflow secured with
+                            <b>30+ Row-Level Security policies</b> and transactional SQL functions.
+                        </p>
+                        <ul class="projects__tags">
+                            <li>Flutter</li><li>Dart</li><li>Riverpod</li><li>Supabase</li><li>PostgreSQL</li>
+                        </ul>
+                    </div>
+                    <div class="projects__buttons">
+                        <a href="https://github.com/Parneet184/HostelManagement" target="_blank"
+                            class="projects__link">
+                            <i class="ri-github-line"></i> Code
+                        </a>
+                        <a href="https://youtube.com/shorts/oejm9wHClbY" target="_blank" class="projects__link">
+                            <i class="ri-play-circle-line"></i> Watch demo
+                        </a>
+                    </div>
+                </article>
+
+                <!-- WANDERLUST -->
+                <article class="projects__card">
+                    <div class="projects__image">
+                        <img src="assets/img/wanderlust.svg"
+                            alt="WanderLust travel listings with ML price estimates" class="projects__img" />
+                    </div>
+                    <div class="projects__content">
+                        <h3 class="projects__subtitle">Full Stack + ML · May 2025</h3>
+                        <h2 class="projects__title">WanderLust — Travel Listings with ML Price Prediction</h2>
+                        <p class="projects__description">
+                            Listing platform with authentication, owner-based authorization, reviews, search,
+                            filtering and image uploads. A <b>Random Forest price model</b> served via a Flask REST
+                            API compares predicted vs listed prices, with graceful fallback.
+                        </p>
+                        <ul class="projects__tags">
+                            <li>Node.js</li><li>Express.js</li><li>MongoDB</li><li>Passport.js</li><li>Flask</li><li>Scikit-learn</li>
+                        </ul>
+                    </div>
+                    <div class="projects__buttons">
+                        <a href="https://github.com/Parneet184/Wanderlust/tree/ml-integration" target="_blank"
+                            class="projects__link">
+                            <i class="ri-github-line"></i> Code
                         </a>
                         <a href="https://wanderlust-e5a6.onrender.com" target="_blank" class="projects__link">
-                            <i class="ri-dribbble-line"></i> View
+                            <i class="ri-external-link-line"></i> Live demo
                         </a>
                     </div>
                 </article>
 
-                <article class="projects__card">
-                    <div class="projects__image">
-                        <img src="assets/img/project-3.jpg" alt="image" class="projects__img" />
-                    </div>
-                    <div class="projects__content">
-                        <h3 class="projects__subtitle">App</h3>
-                        <h2 class="projects__title">Akal Cafe - Canteen Management System</h2>
-                        <p class="projects__description">
-                            Designed and implemented a Canteen Management system for real-time
-                            order tracking and inventory handling.
+            </div>
+        </section>
+
+        <!-- ACHIEVEMENTS -->
+        <section class="achievements section" id="achievements">
+            <h2 class="section__title-2">
+                <span>Achievements.</span>
+            </h2>
+
+            <div class="services__container container grid">
+                <article class="services__card">
+                    <div class="services__border"></div>
+                    <div class="services__content">
+                        <div class="services__icon">
+                            <div class="services__box"></div>
+                            <i class="ri-award-fill"></i>
+                        </div>
+                        <h2 class="services__title">Best Poster Award</h2>
+                        <p class="services__description">
+                            Best Poster Presentation at the International Conference CISTM-2025 for SupplySync.
                         </p>
-                    </div>
-                    <div class="projects__buttons">
-                        <a href="https://github.com/GursajanpreetSingh/CanteenApp" target="_blank"
-                            class="projects__link">
-                            <i class="ri-github-line"></i> View
-                        </a>
-                        <a href="" target="_blank" class="projects__link">
-                            <i class="ri-dribbble-line"></i> Download
-                        </a>
                     </div>
                 </article>
 
-                <article class="projects__card">
-                    <div class="projects__image">
-                        <img src="assets/img/project-1.jpg" alt="image" class="projects__img" />
-                    </div>
-                    <div class="projects__content">
-                        <h3 class="projects__subtitle">Website</h3>
-                        <h2 class="projects__title">Game Hub </h2>
-                        <p class="projects__description">
-                            Python-based platform offering <b>50+ games</b> built using various libraries and
-                            interactive UI designs.
+                <article class="services__card">
+                    <div class="services__border"></div>
+                    <div class="services__content">
+                        <div class="services__icon">
+                            <div class="services__box"></div>
+                            <i class="ri-team-fill"></i>
+                        </div>
+                        <h2 class="services__title">Society President</h2>
+                        <p class="services__description">
+                            Leading 7 clubs; 53+ technical initiatives and 3,400+ participant engagements since Oct 2024.
                         </p>
                     </div>
-                    <div class="projects__buttons">
-                        <a href="https://github.com/Parneet184/Game_Hub" target="_blank" class="projects__link">
-                            <i class="ri-github-line"></i> View
-                        </a>
-                        <a href="https://parneet184.github.io/Game_Hub/" target="_blank" class="projects__link">
-                            <i class="ri-dribbble-line"></i> View
-                        </a>
-                    </div>
                 </article>
-                <article class="projects__card">
-                    <div class="projects__image">
-                        <img src="assets/img/project-2.jpg" alt="image" class="projects__img" />
-                    </div>
-                    <div class="projects__content">
-                        <h3 class="projects__subtitle">Machine Learning</h3>
-                        <h2 class="projects__title">Facial Emotion Recognition</h2>
-                        <p class="projects__description">
-                            Trained a deep learning model using ResNet-18 (CNN) to detect facial emotions, age, and
-                            gender from human images.
+
+                <article class="services__card">
+                    <div class="services__border"></div>
+                    <div class="services__content">
+                        <div class="services__icon">
+                            <div class="services__box"></div>
+                            <i class="ri-rocket-2-fill"></i>
+                        </div>
+                        <h2 class="services__title">Aspire Leaders</h2>
+                        <p class="services__description">
+                            Selected for the Aspire Leaders Program, Aspire Institute (2024).
                         </p>
                     </div>
-                    <div class="projects__buttons">
-                        <!-- <a href="https://www.github.com/" target="_blank" class="projects__link">
-                            <i class="ri-github-line"></i> View
-                        </a>
-                        <a href="https://www.dribbble.com/" target="_blank" class="projects__link">
-                            <i class="ri-dribbble-line"></i> View
-                        </a> -->
+                </article>
+
+                <article class="services__card">
+                    <div class="services__border"></div>
+                    <div class="services__content">
+                        <div class="services__icon">
+                            <div class="services__box"></div>
+                            <i class="ri-terminal-box-fill"></i>
+                        </div>
+                        <h2 class="services__title">250+ Problems</h2>
+                        <p class="services__description">
+                            Solved 250+ problems on Codeforces, practising DSA in Java.
+                        </p>
                     </div>
                 </article>
+
+                <article class="services__card">
+                    <div class="services__border"></div>
+                    <div class="services__content">
+                        <div class="services__icon">
+                            <div class="services__box"></div>
+                            <i class="ri-trophy-fill"></i>
+                        </div>
+                        <h2 class="services__title">Sports Champion</h2>
+                        <p class="services__description">
+                            Two-time Cricket &amp; Chess Tournament Champion (2025, 2026).
+                        </p>
+                    </div>
+                </article>
+
+                <article class="services__card">
+                    <div class="services__border"></div>
+                    <div class="services__content">
+                        <div class="services__icon">
+                            <div class="services__box"></div>
+                            <i class="ri-graduation-cap-fill"></i>
+                        </div>
+                        <h2 class="services__title">CGPA 9.71</h2>
+                        <p class="services__description">
+                            B.Tech CSE (AI/ML), Akal University, Talwandi Sabo · 2023 – 2027.
+                        </p>
+                    </div>
+                </article>
+            </div>
+
+            <div class="certs container">
+                <h3 class="certs__title">Certifications</h3>
+                <ul class="certs__list">
+                    <li class="certs__item"><span>Python for Data Science, AI and Development — IBM / Coursera</span><span class="certs__year">2024</span></li>
+                    <li class="certs__item"><span>Alpha (DSA with Java) — Apna College</span><span class="certs__year">2024</span></li>
+                    <li class="certs__item"><span>Delta (Web Development with MERN Stack) — Apna College</span><span class="certs__year">2025</span></li>
+                    <li class="certs__item"><span>C, C++, Python Training — Spoken Tutorial Project, IIT Bombay</span><span class="certs__year">2025</span></li>
+                    <li class="certs__item"><span>100 Days of Code: The Complete Python Pro Bootcamp — Udemy</span><span class="certs__year">2026</span></li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- CONNECT -->
+        <section class="services section" id="connect">
+            <h2 class="section__title-1">
+                <span>Let's Connect.</span>
+            </h2>
+
+            <div class="services__container container grid">
+                <a href="https://www.linkedin.com/in/parneet-kaur-257312296/" target="_blank" class="services__link">
+                    <article class="services__card">
+                        <div class="services__border"></div>
+                        <div class="services__content">
+                            <div class="services__icon">
+                                <div class="services__box"></div>
+                                <i class="ri-linkedin-box-fill"></i>
+                            </div>
+                            <h2 class="services__title">LinkedIn</h2>
+                            <p class="services__description">
+                                Connect with me professionally and explore my experience, leadership, and projects.
+                            </p>
+                        </div>
+                    </article>
+                </a>
+
+                <a href="https://github.com/Parneet184" target="_blank" class="services__link">
+                    <article class="services__card">
+                        <div class="services__border"></div>
+                        <div class="services__content">
+                            <div class="services__icon">
+                                <div class="services__box"></div>
+                                <i class="ri-github-fill"></i>
+                            </div>
+                            <h2 class="services__title">GitHub</h2>
+                            <p class="services__description">
+                                Explore my projects, code repositories, and real-world implementations.
+                            </p>
+                        </div>
+                    </article>
+                </a>
+
+                <a href="mailto:parneet100804@gmail.com" class="services__link">
+                    <article class="services__card">
+                        <div class="services__border"></div>
+                        <div class="services__content">
+                            <div class="services__icon">
+                                <div class="services__box"></div>
+                                <i class="ri-mail-fill"></i>
+                            </div>
+                            <h2 class="services__title">Email</h2>
+                            <p class="services__description">
+                                parneet100804@gmail.com
+                            </p>
+                        </div>
+                    </article>
+                </a>
+
+                <a href="https://codeforces.com/profile/Parneetkaur184" target="_blank" class="services__link">
+                    <article class="services__card">
+                        <div class="services__border"></div>
+                        <div class="services__content">
+                            <div class="services__icon">
+                                <div class="services__box"></div>
+                                <i class="ri-terminal-box-fill"></i>
+                            </div>
+                            <h2 class="services__title">Codeforces</h2>
+                            <p class="services__description">
+                                250+ problems solved — my competitive programming journey.
+                            </p>
+                        </div>
+                    </article>
+                </a>
+
+                <a href="https://www.hackerrank.com/profile/parneet100804" target="_blank" class="services__link">
+                    <article class="services__card">
+                        <div class="services__border"></div>
+                        <div class="services__content">
+                            <div class="services__icon">
+                                <div class="services__box"></div>
+                                <i class="ri-code-box-fill"></i>
+                            </div>
+                            <h2 class="services__title">HackerRank</h2>
+                            <p class="services__description">
+                                Problem-solving practice and coding certifications.
+                            </p>
+                        </div>
+                    </article>
+                </a>
+
+                <a href="assets/Parneet_Kaur_CV.pdf" target="_blank" class="services__link">
+                    <article class="services__card">
+                        <div class="services__border"></div>
+                        <div class="services__content">
+                            <div class="services__icon">
+                                <div class="services__box"></div>
+                                <i class="ri-file-text-fill"></i>
+                            </div>
+                            <h2 class="services__title">Resume</h2>
+                            <p class="services__description">
+                                View or download my latest CV.
+                            </p>
+                        </div>
+                    </article>
+                </a>
             </div>
         </section>
 
@@ -598,12 +616,12 @@
                         <span>Contact Me.</span>
                     </h2>
                     <p class="contact__description-1">
-                        I will read all emails. send me any message you want and I'll get
-                        back to you.
+                        Open to Software Engineering and AI/ML roles and internships. Send me a message and I'll
+                        get back to you.
                     </p>
 
                     <p class="contact__description-2">
-                        Have suggestions or ideas? Feel free to share them — let’s connect!
+                        Have suggestions or ideas? Feel free to share them — let's connect!
                     </p>
 
                     <div class="geometric-box"></div>
@@ -616,8 +634,8 @@
                         <div class="contact__group">
                             <div class="contact__box">
                                 <input type="text" name="user_name" class="contact__input" id="name" required
-                                    placeholder="First Name" />
-                                <label for="name" class="contact__label">First Name</label>
+                                    placeholder="Name" />
+                                <label for="name" class="contact__label">Name</label>
                             </div>
 
                             <div class="contact__box">
@@ -652,23 +670,23 @@
                     <div class="contact__social-data">
                         <div>
                             <p class="contact__social-description-1">
-                                Does not send emails
+                                Prefer email or socials?
                             </p>
                             <p class="contact__social-description-2">
-                                Write me on my social networks
+                                Reach me directly
                             </p>
                         </div>
                         <div class="contact__social-links">
-                            <!-- <a href="https://www.facebook.com/" target="_blank" class="contact__social-link">
-                                <i class="ri-facebook-circle-line"></i>
-                            </a> -->
-                            <a href="" target="_blank" class="contact__social-link">
-                                <i class="ri-instagram-line"></i>
+                            <a href="mailto:parneet100804@gmail.com" class="contact__social-link" aria-label="Email">
+                                <i class="ri-mail-line"></i>
                             </a>
-
                             <a href="https://www.linkedin.com/in/parneet-kaur-257312296/" target="_blank"
-                                class="contact__social-link">
+                                class="contact__social-link" aria-label="LinkedIn">
                                 <i class="ri-linkedin-box-line"></i>
+                            </a>
+                            <a href="https://github.com/Parneet184" target="_blank" class="contact__social-link"
+                                aria-label="GitHub">
+                                <i class="ri-github-line"></i>
                             </a>
                         </div>
                     </div>
@@ -681,27 +699,20 @@
     <footer class="footer">
         <div class="footer__container container grid">
             <ul class="footer__links">
-                <li>
-                    <a href="#about" class="footer__link">About</a>
-                </li>
-
-                <li>
-                    <a href="#services" class="footer__link">Services</a>
-                </li>
-
-                <li>
-                    <a href="#projects" class="footer__link">Project</a>
-                </li>
+                <li><a href="#about" class="footer__link">About</a></li>
+                <li><a href="#projects" class="footer__link">Projects</a></li>
+                <li><a href="#achievements" class="footer__link">Achievements</a></li>
+                <li><a href="#contact" class="footer__link">Contact</a></li>
             </ul>
 
             <span class="footer__copy">
-                &#169; All Right Reserved <a href=""></a>
+                &#169; 2026 <a href="#home">Parneet Kaur</a>. All rights reserved.
             </span>
         </div>
     </footer>
 
     <!-- SCROLL UP -->
-    <a href="#" class="scrollup" id="scroll-up">
+    <a href="#" class="scrollup" id="scroll-up" aria-label="Back to top">
         <i class="ri-arrow-up-s-line"></i>
     </a>
 
